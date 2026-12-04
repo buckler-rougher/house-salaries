@@ -273,8 +273,8 @@ def party_for(org_key, office_type):
     filter); caucus is which conference they actually sit with (used for D/R
     breakdowns where a nominal-independent-but-caucuses-with-a-party case
     would otherwise show up as a meaningless third bucket); bioguide is their
-    Bioguide ID, used to link their official photo from the Biographical
-    Directory of the U.S. Congress (bioguide.congress.gov)."""
+    Bioguide ID, used to link their official photo from the Clerk of the
+    House (clerk.house.gov/images/members/<bioguide>.jpg)."""
     if office_type != "member":
         return None
     if org_key not in MEMBER_PARTY_BY_ORG:

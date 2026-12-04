@@ -91,12 +91,12 @@ function partyValueOf(item) {
   return null;
 }
 
-// Bioguide's photo endpoint is keyed off the Bioguide ID's first letter,
-// e.g. "P000197" -> .../photo/P/P000197.jpg — see the footer's Biographical
-// Directory of the U.S. Congress attribution for the source.
+// The Clerk of the House's photo path is keyed off the Bioguide ID,
+// e.g. "P000197" -> .../images/members/P000197.jpg — see the footer's
+// Clerk of the House attribution for the source.
 function memberPhotoHeaderHtml(party, officeName) {
   if (!party?.bioguide) return "";
-  const url = `https://bioguide.congress.gov/bioguide/photo/${party.bioguide[0]}/${party.bioguide}.jpg`;
+  const url = `https://clerk.house.gov/images/members/${party.bioguide}.jpg`;
   return `<div class="office-detail-member-header">
     <img class="office-detail-photo" src="${url}" alt="${esc(officeName)}" decoding="sync" onerror="this.parentElement.remove()">
     <div>
